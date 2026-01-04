@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grappling Hook Game - GAMR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="hud">
+            <div class="hud-top">
+                <div class="hud-stat">
+                    <span class="label">Speed:</span>
+                    <span id="speed-text" class="value">0</span>
+                </div>
+                <div class="hud-stat">
+                    <span class="label">Grapples:</span>
+                    <span id="grapples-text" class="value">0</span>
+                </div>
+                <div class="hud-stat">
+                    <span class="label">Distance:</span>
+                    <span id="distance-text" class="value">0m</span>
+                </div>
+                <div class="hud-stat">
+                    <span class="label">Gun:</span>
+                    <span id="gun-text" class="value">None</span>
+                </div>
+                <div class="hud-stat">
+                    <span class="label">Ammo:</span>
+                    <span id="ammo-text" class="value">0</span>
+                </div>
+            </div>
+        </div>
+        
+        <div id="crosshair"></div>
+        
+        <div id="start-screen" class="screen">
+            <h1>🪝 GRAPPLING HOOK</h1>
+            <p>Click to start playing</p>
+            <div class="instructions">
+                <h3>Controls:</h3>
+                <p><strong>WASD</strong> - Move</p>
+                <p><strong>Mouse</strong> - Look around</p>
+                <p><strong>Left Click</strong> - Grapple to buildings</p>
+                <p><strong>Space</strong> - Jump</p>
+                <p><strong>Shift</strong> - Sprint</p>
+                <p><strong>Release Click</strong> - Release grapple</p>
+                <p><strong>Note:</strong> Run "npm install" then "npm start" for multiplayer</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
